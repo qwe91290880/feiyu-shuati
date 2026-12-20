@@ -32,19 +32,11 @@
 | --- | --- |
 | `index.html` | 构建好的单文件应用，也是 GitHub Pages 的入口 |
 | `.nojekyll` | 让 GitHub Pages 原样发布静态文件 |
-| `src/` | 页面模板、样式、应用逻辑、旧内核垫片与图标 |
-| `build.py` | 从 `tk.xlsx` 与 `src/` 重新生成 `index.html` |
-| `tk.xlsx` | 题库源表 |
+| `README.md` | 本说明 |
 
-## 本地构建与更新
+## 更新页面
 
-需要 Python 3、`openpyxl` 和 `Pillow`：
-
-```bash
-python build.py
-```
-
-修改 `src/` 或 `tk.xlsx` 后重新运行构建，再提交并推送到 `main` 分支，GitHub Pages 会自动发布更新。也可以直接用浏览器打开 `index.html` 本地使用。
+在维护工作区重新构建 `index.html` 后，进入本仓库「Add file → Upload files」，上传新的 `index.html` 并提交到 `main` 分支，GitHub Pages 会自动更新。也可以直接用浏览器打开 `index.html` 本地使用。
 
 ## 说明
 
